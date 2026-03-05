@@ -1,0 +1,24 @@
+.student-icon {
+    color: #27ae60 !important;
+  }
+  
+  .auth-footer ul {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0 0 0;
+    text-align: left;
+  }
+  
+  .auth-footer ul li {
+    padding: 5px 0;
+    padding-left: 20px;
+    position: relative;
+  }
+  
+  .auth-footer ul li:before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #27ae60;
+    font-weight: bold;
+  }

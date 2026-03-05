@@ -1,0 +1,151 @@
+.auth-container {
+    min-height: calc(100vh - 70px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  }
+  
+  .auth-card {
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    padding: 40px;
+    width: 100%;
+    max-width: 450px;
+    animation: fadeInUp 0.5s ease;
+  }
+  
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  .auth-header {
+    text-align: center;
+    margin-bottom: 30px;
+  }
+  
+  .auth-icon {
+    font-size: 64px;
+    color: #667eea;
+    margin-bottom: 16px;
+  }
+  
+  .auth-header h2 {
+    color: #2c3e50;
+    margin-bottom: 8px;
+    font-size: 28px;
+  }
+  
+  .auth-header p {
+    color: #7f8c8d;
+    font-size: 16px;
+  }
+  
+  .auth-form {
+    margin-top: 30px;
+  }
+  
+  .form-group label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+    color: #2c3e50;
+    font-weight: 600;
+  }
+  
+  .btn-block {
+    width: 100%;
+    margin-top: 20px;
+    padding: 14px;
+    font-size: 18px;
+  }
+  
+  .auth-footer {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #e0e0e0;
+    text-align: center;
+    font-size: 14px;
+    color: #7f8c8d;
+  }
+  
+  .auth-footer p {
+    margin: 5px 0;
+  }
+  
+  @media (max-width: 480px) {
+    .auth-card {
+      padding: 30px 20px;
+    }
+  
+    .auth-icon {
+      font-size: 48px;
+    }
+  
+    .auth-header h2 {
+      font-size: 24px;
+    }
+  }
+
+  /* Auth Navigation Between Login Pages */
+.auth-navigation {
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid #e0e0e0;
+  text-align: center;
+}
+
+.auth-navigation p {
+  color: #7f8c8d;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.switch-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.admin-switch {
+  background: rgba(255, 215, 0, 0.1);
+  color: #f39c12;
+  border-color: rgba(255, 215, 0, 0.3);
+}
+
+.admin-switch:hover {
+  background: rgba(255, 215, 0, 0.2);
+  border-color: rgba(255, 215, 0, 0.5);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(243, 156, 18, 0.2);
+}
+
+.student-switch {
+  background: rgba(76, 175, 80, 0.1);
+  color: #27ae60;
+  border-color: rgba(76, 175, 80, 0.3);
+}
+
+.student-switch:hover {
+  background: rgba(76, 175, 80, 0.2);
+  border-color: rgba(76, 175, 80, 0.5);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(39, 174, 96, 0.2);
+}
