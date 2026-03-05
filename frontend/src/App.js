@@ -25,7 +25,7 @@ import Navbar from './components/Common/Navbar';
 
 function AppRoutes() {
   const { adminAuth, studentAuth } = useContext(AuthContext);
-console.log('yes')
+
   useEffect(() => {
     console.log('🔍 App Routes - Auth State Check');
     console.log('Admin Auth:', adminAuth.isAuthenticated);
