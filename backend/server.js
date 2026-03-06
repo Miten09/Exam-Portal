@@ -18,7 +18,7 @@ const corsOptions = {
     const allowedOrigins = [
       'http://localhost:3000',                              // Local development
       'https://exam-portal-student.netlify.app',           // Production frontend
-      'https://exam-portal-zz3m.onrender.com'             // Backend itself
+      'https://exam-portal-so97.onrender.com'             // Backend itself
     ];
 
     // Allow requests with no origin (mobile apps, Postman, server-to-server)
