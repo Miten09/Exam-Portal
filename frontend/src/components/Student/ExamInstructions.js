@@ -130,16 +130,16 @@ function ExamInstructions() {
               </div>
             </div>
 
-            <div className="instruction-item">
+            {/* <div className="instruction-item">
               <span className="instruction-number">4</span>
               <div>
                 <strong>Auto-Save:</strong>
-                <p>Your answers are automatically saved every <strong>10 seconds</strong> and when you navigate between questions.</p>
+                <p>Your answers are automatically saved when you navigate between questions.</p>
               </div>
-            </div>
+            </div> */}
 
             <div className="instruction-item">
-              <span className="instruction-number">5</span>
+              <span className="instruction-number">4</span>
               <div>
                 <strong>Navigation:</strong>
                 <p>You can navigate between questions using the "Previous" and "Next" buttons. Your progress is saved.</p>
@@ -147,7 +147,7 @@ function ExamInstructions() {
             </div>
 
             <div className="instruction-item">
-              <span className="instruction-number">6</span>
+              <span className="instruction-number">5</span>
               <div>
                 <strong>One Attempt Only:</strong>
                 <p>You can attempt this exam <strong>ONLY ONCE</strong>. Once submitted, you cannot retake it.</p>
@@ -155,7 +155,7 @@ function ExamInstructions() {
             </div>
 
             <div className="instruction-item">
-              <span className="instruction-number">7</span>
+              <span className="instruction-number">6</span>
               <div>
                 <strong>System Requirements:</strong>
                 <p>Ensure stable internet connection. If disconnected, you can resume when reconnected (time will continue running).</p>
@@ -163,7 +163,7 @@ function ExamInstructions() {
             </div>
 
             <div className="instruction-item">
-              <span className="instruction-number">8</span>
+              <span className="instruction-number">7</span>
               <div>
                 <strong>Submit:</strong>
                 <p>Click "Submit Exam" when you're done. You'll be asked to confirm before final submission.</p>

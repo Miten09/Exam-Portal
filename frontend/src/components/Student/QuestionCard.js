@@ -51,9 +51,7 @@ You can:
 - Explain concepts
 - Write code
 - Provide examples
-- Add explanations
-
-Your answer will be auto-saved every 10 seconds."
+- Add explanations"
           rows={15}
         />
       </div>

@@ -16,7 +16,7 @@ function SubmissionSuccess() {
         <div className="success-info">
           <div className="info-item">
             <strong>What's Next?</strong>
-            <p>Your exam will be reviewed by the instructor. Results will be shared with you via email.</p>
+            <p>Your exam will be reviewed by the instructor.</p>
           </div>
           
           <div className="info-item">
